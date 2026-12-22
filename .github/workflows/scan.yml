@@ -1,0 +1,81 @@
+name: Live F&O OrderBlock Scan & Pages Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even outside NSE market hours"
+        required: false
+        default: "false"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-scan"
+  cancel-in-progress: true
+
+jobs:
+  scan-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check NSE Market Hours (IST)
+        id: mkt
+        run: |
+          python - << 'EOF'
+          import os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          now = datetime.now(ZoneInfo("Asia/Kolkata"))
+          hm = now.hour * 100 + now.minute
+          is_open = (now.weekday() < 5) and (915 <= hm <= 1535)
+          ev = os.environ.get("GITHUB_EVENT_NAME", "")
+          force = os.environ.get("INPUT_FORCE", "false").lower() == "true"
+          should_run = is_open or force or (ev == "push")
+          print(f"IST={now.strftime('%Y-%m-%d %H:%M')} event={ev} force={force} -> run_scan={should_run}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run_scan={'true' if should_run else 'false'}\n")
+          EOF
+        env:
+          INPUT_FORCE: ${{ github.event.inputs.force }}
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        if: steps.mkt.outputs.run_scan == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        if: steps.mkt.outputs.run_scan == 'true'
+        run: pip install -r orderblock_proto/requirements.txt
+
+      - name: Run F&O OrderBlock Scanner
+        if: steps.mkt.outputs.run_scan == 'true'
+        run: python orderblock_proto/scanner.py --once
+
+      - name: Setup GitHub Pages
+        if: steps.mkt.outputs.run_scan == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload dashboard artifact
+        if: steps.mkt.outputs.run_scan == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "orderblock_proto/dashboard"
+
+      - name: Deploy to GitHub Pages
+        if: steps.mkt.outputs.run_scan == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
