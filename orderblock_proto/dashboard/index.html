@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrderBlock Proto — Live F&amp;O Flow Terminal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Slim Icon Rail (matches order-block.com) -->
+    <nav class="left-rail" aria-label="Primary">
+      <div class="rail-logo" title="OrderBlock Proto">
+        <span class="lb1"></span><span class="lb2"></span><span class="lb3"></span>
+      </div>
+      <button class="rail-btn active" title="Live Flow Terminal">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4v16M12 4v16M19 4v16M3 9h4M10 14h4M17 7h4"/></svg>
+      </button>
+      <button id="rail-refresh" class="rail-btn" title="Reload snapshot">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      </button>
+      <div class="rail-spacer"></div>
+      <div id="live-dot-rail" class="rail-status-dot" title="Feed status"></div>
+      <div class="rail-mini-tag" id="rail-provider">YF</div>
+    </nav>
+
+    <!-- Main Full-Screen Terminal -->
+    <div class="main-area">
+      <!-- Compact Top Bar -->
+      <header class="topbar">
+        <div class="top-left">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="search-input" type="text" placeholder="Search 218 F&amp;O stocks..." autocomplete="off" />
+            <span class="kbd-hint">Ctrl K</span>
+          </div>
+          <span id="status-pill" class="pill pill-live">LIVE</span>
+          <span id="oi-pill" class="pill pill-oi">EOD OI</span>
+          <button id="clear-sector-btn" class="pill pill-clear hidden">Clear Sector ✕</button>
+        </div>
+        <div class="top-right">
+          <span id="stamp-line" class="mono stamp-line">--</span>
+          <button id="refresh-btn" class="btn-ghost">↻ Refresh</button>
+        </div>
+      </header>
+
+      <!-- Full-Screen 3-Zone Flow Terminal (Flow Canvas | Pyramid Funnel | 6 Hero Pick Cards) -->
+      <main class="flow-terminal" id="flow-terminal">
+        <!-- SVG Bezier Connector Layer spanning Flow -> Pyramid -> Hero Picks -->
+        <svg id="flow-connectors" class="flow-connectors" aria-hidden="true"></svg>
+
+        <!-- ZONE 1: Left — Micro Dot Plot + Sector Spaghetti Flow + 218→40 Funnel Bar -->
+        <section class="zone-flow">
+          <div class="micro-top">
+            <div class="micro-dot-wrap">
+              <canvas id="dotplot-canvas"></canvas>
+              <div id="dot-tooltip" class="dot-tooltip hidden"></div>
+            </div>
+            <div class="micro-counts">
+              <div class="mc-lead" id="leading-badge">▲ --</div>
+              <div class="mc-stats">
+                <div class="mc-bull"><span class="mc-lbl">▲ BULLISH</span><b id="bull-count">--</b></div>
+                <div class="mc-bear"><span class="mc-lbl">▼ BEARISH</span><b id="bear-count">--</b></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="spaghetti-wrap" id="spaghetti-wrap">
+            <!-- Sector Labels Overlay on Left -->
+            <div id="flow-sectors" class="flow-sectors"></div>
+            <!-- Live Intraday 218-stock Curves Canvas -->
+            <canvas id="flow-canvas"></canvas>
+            <!-- Vertical Funnel Gate Counters -->
+            <div class="funnel-gate gate-all" id="gate-all-lbl">218</div>
+            <div class="funnel-gate gate-40" id="gate-40-lbl">40</div>
+            <div class="flow-time-axis mono" id="flow-time-axis">
+              <span>09:15</span><span>11:00</span><span>13:00</span><span id="axis-end">--</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ZONE 2: Center — Stepped Contender Pyramid (Ranks 13–20 | 8–12 | 4–7 | 1–3) -->
+        <section class="zone-pyramid">
+          <div class="pyramid-half pyramid-bull" id="pyr-bull"></div>
+          <div class="pyramid-divider">
+            <span class="div-tag mono" id="div-summary">218 → 40 → 6 PICKS</span>
+          </div>
+          <div class="pyramid-half pyramid-bear" id="pyr-bear"></div>
+        </section>
+
+        <!-- ZONE 3: Right — 6 Hero Pick Cards (3 Bullish + 3 Bearish with Live Mini 5m OB Charts!) -->
+        <section class="zone-heroes">
+          <div class="hero-stack" id="heroes-bull"></div>
+          <div class="hero-divider"></div>
+          <div class="hero-stack" id="heroes-bear"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Full-Screen Interactive Stock Order Block Popup Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-id">
+          <div class="modal-title-row">
+            <h2 id="m-symbol">--</h2>
+            <span id="m-sector" class="m-sector">--</span>
+            <span id="m-side-badge" class="side-badge">--</span>
+            <span id="m-score-badge" class="score-badge">--</span>
+          </div>
+          <div class="modal-sub-row">
+            <span id="m-rank-text" class="mono">--</span>
+            <span id="m-rule-badge" class="rule-badge">--</span>
+          </div>
+        </div>
+        <div class="modal-price-wrap">
+          <div id="m-ltp" class="m-ltp mono">--</div>
+          <div id="m-chg" class="m-chg mono">--</div>
+        </div>
+        <div class="modal-actions">
+          <button id="m-prev" class="icon-btn" title="Previous stock (←)">←</button>
+          <button id="m-next" class="icon-btn" title="Next stock (→)">→</button>
+          <button id="m-close" class="icon-btn close-btn" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div id="m-levels-strip" class="levels-strip"></div>
+      <div id="m-oi-strip" class="oi-strip"></div>
+
+      <div class="chart-toolbar">
+        <div class="chart-title">5-MIN ORDER BLOCK &amp; LIQUIDITY CHART <span id="m-session-tag" class="mono"></span></div>
+        <div class="chart-toggles">
+          <label><input type="checkbox" id="toggle-vwap" checked /> VWAP</label>
+          <label><input type="checkbox" id="toggle-walls" checked /> EOD CE/PE Walls</label>
+        </div>
+      </div>
+      <div class="chart-stage" id="chart-stage">
+        <div id="lw-chart" class="lw-chart"></div>
+        <canvas id="ob-overlay-canvas" class="ob-overlay-canvas"></canvas>
+        <div id="chart-empty" class="chart-empty hidden">No candle data available</div>
+      </div>
+      <div class="chart-foot">
+        <span><i class="cf-swatch cf-ob"></i> Active 5m OB Zone</span>
+        <span><i class="cf-swatch cf-old"></i> Earlier Session OB</span>
+        <span><i class="cf-swatch cf-vwap"></i> VWAP (dashed)</span>
+        <span><i class="cf-swatch cf-amber"></i> Deeper Levels (S2–S4 / R2–R4)</span>
+        <span><i class="cf-swatch cf-wall"></i> EOD OI Wall (±8%)</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

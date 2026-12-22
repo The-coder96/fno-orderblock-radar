@@ -1,0 +1,1337 @@
+{
+  "source": "https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv",
+  "count": 218,
+  "sector_counts": {
+    "FIN SERVICE": 30,
+    "ENERGY": 24,
+    "PHARMA": 17,
+    "AUTO": 17,
+    "CONSUMER": 16,
+    "BANK": 14,
+    "FMCG": 14,
+    "IT": 13,
+    "CAP GOODS": 11,
+    "METAL": 10,
+    "PSU BANK": 8,
+    "CHEMICALS": 7,
+    "OTHER": 6,
+    "REALTY": 6,
+    "INFRA": 5,
+    "DEFENCE": 5,
+    "NEW-AGE": 5,
+    "CEMENT": 4,
+    "TELECOM": 3,
+    "LOGISTICS": 2,
+    "AVIATION": 1
+  },
+  "stocks": [
+    {
+      "symbol": "360ONE",
+      "sector": "FIN SERVICE",
+      "yahoo": "360ONE.NS",
+      "fyers": "NSE:360ONE-EQ"
+    },
+    {
+      "symbol": "ABB",
+      "sector": "CAP GOODS",
+      "yahoo": "ABB.NS",
+      "fyers": "NSE:ABB-EQ"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "sector": "FIN SERVICE",
+      "yahoo": "ABCAPITAL.NS",
+      "fyers": "NSE:ABCAPITAL-EQ"
+    },
+    {
+      "symbol": "ACUTAAS",
+      "sector": "PHARMA",
+      "yahoo": "ACUTAAS.NS",
+      "fyers": "NSE:ACUTAAS-EQ"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "sector": "ENERGY",
+      "yahoo": "ADANIENSOL.NS",
+      "fyers": "NSE:ADANIENSOL-EQ"
+    },
+    {
+      "symbol": "ADANIENT",
+      "sector": "INFRA",
+      "yahoo": "ADANIENT.NS",
+      "fyers": "NSE:ADANIENT-EQ"
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "sector": "ENERGY",
+      "yahoo": "ADANIGREEN.NS",
+      "fyers": "NSE:ADANIGREEN-EQ"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "sector": "INFRA",
+      "yahoo": "ADANIPORTS.NS",
+      "fyers": "NSE:ADANIPORTS-EQ"
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "sector": "ENERGY",
+      "yahoo": "ADANIPOWER.NS",
+      "fyers": "NSE:ADANIPOWER-EQ"
+    },
+    {
+      "symbol": "ALKEM",
+      "sector": "PHARMA",
+      "yahoo": "ALKEM.NS",
+      "fyers": "NSE:ALKEM-EQ"
+    },
+    {
+      "symbol": "AMBER",
+      "sector": "CONSUMER",
+      "yahoo": "AMBER.NS",
+      "fyers": "NSE:AMBER-EQ"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "sector": "CEMENT",
+      "yahoo": "AMBUJACEM.NS",
+      "fyers": "NSE:AMBUJACEM-EQ"
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "sector": "FIN SERVICE",
+      "yahoo": "ANANDRATHI.NS",
+      "fyers": "NSE:ANANDRATHI-EQ"
+    },
+    {
+      "symbol": "ANGELONE",
+      "sector": "FIN SERVICE",
+      "yahoo": "ANGELONE.NS",
+      "fyers": "NSE:ANGELONE-EQ"
+    },
+    {
+      "symbol": "APARINDS",
+      "sector": "OTHER",
+      "yahoo": "APARINDS.NS",
+      "fyers": "NSE:APARINDS-EQ"
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "sector": "METAL",
+      "yahoo": "APLAPOLLO.NS",
+      "fyers": "NSE:APLAPOLLO-EQ"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "sector": "PHARMA",
+      "yahoo": "APOLLOHOSP.NS",
+      "fyers": "NSE:APOLLOHOSP-EQ"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "sector": "AUTO",
+      "yahoo": "ASHOKLEY.NS",
+      "fyers": "NSE:ASHOKLEY-EQ"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "sector": "CONSUMER",
+      "yahoo": "ASIANPAINT.NS",
+      "fyers": "NSE:ASIANPAINT-EQ"
+    },
+    {
+      "symbol": "ASTRAL",
+      "sector": "CAP GOODS",
+      "yahoo": "ASTRAL.NS",
+      "fyers": "NSE:ASTRAL-EQ"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "sector": "AUTO",
+      "yahoo": "ATHERENERG.NS",
+      "fyers": "NSE:ATHERENERG-EQ"
+    },
+    {
+      "symbol": "AUBANK",
+      "sector": "BANK",
+      "yahoo": "AUBANK.NS",
+      "fyers": "NSE:AUBANK-EQ"
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "sector": "PHARMA",
+      "yahoo": "AUROPHARMA.NS",
+      "fyers": "NSE:AUROPHARMA-EQ"
+    },
+    {
+      "symbol": "AXISBANK",
+      "sector": "BANK",
+      "yahoo": "AXISBANK.NS",
+      "fyers": "NSE:AXISBANK-EQ"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "sector": "AUTO",
+      "yahoo": "BAJAJ-AUTO.NS",
+      "fyers": "NSE:BAJAJ-AUTO-EQ"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "sector": "FIN SERVICE",
+      "yahoo": "BAJAJFINSV.NS",
+      "fyers": "NSE:BAJAJFINSV-EQ"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "sector": "FIN SERVICE",
+      "yahoo": "BAJFINANCE.NS",
+      "fyers": "NSE:BAJFINANCE-EQ"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "sector": "BANK",
+      "yahoo": "BANDHANBNK.NS",
+      "fyers": "NSE:BANDHANBNK-EQ"
+    },
+    {
+      "symbol": "BANKBARODA",
+      "sector": "PSU BANK",
+      "yahoo": "BANKBARODA.NS",
+      "fyers": "NSE:BANKBARODA-EQ"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "sector": "PSU BANK",
+      "yahoo": "BANKINDIA.NS",
+      "fyers": "NSE:BANKINDIA-EQ"
+    },
+    {
+      "symbol": "BDL",
+      "sector": "DEFENCE",
+      "yahoo": "BDL.NS",
+      "fyers": "NSE:BDL-EQ"
+    },
+    {
+      "symbol": "BEL",
+      "sector": "DEFENCE",
+      "yahoo": "BEL.NS",
+      "fyers": "NSE:BEL-EQ"
+    },
+    {
+      "symbol": "BHARATFORG",
+      "sector": "AUTO",
+      "yahoo": "BHARATFORG.NS",
+      "fyers": "NSE:BHARATFORG-EQ"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "sector": "TELECOM",
+      "yahoo": "BHARTIARTL.NS",
+      "fyers": "NSE:BHARTIARTL-EQ"
+    },
+    {
+      "symbol": "BHEL",
+      "sector": "CAP GOODS",
+      "yahoo": "BHEL.NS",
+      "fyers": "NSE:BHEL-EQ"
+    },
+    {
+      "symbol": "BIOCON",
+      "sector": "PHARMA",
+      "yahoo": "BIOCON.NS",
+      "fyers": "NSE:BIOCON-EQ"
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "sector": "CONSUMER",
+      "yahoo": "BLUESTARCO.NS",
+      "fyers": "NSE:BLUESTARCO-EQ"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "sector": "AUTO",
+      "yahoo": "BOSCHLTD.NS",
+      "fyers": "NSE:BOSCHLTD-EQ"
+    },
+    {
+      "symbol": "BPCL",
+      "sector": "ENERGY",
+      "yahoo": "BPCL.NS",
+      "fyers": "NSE:BPCL-EQ"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "sector": "FMCG",
+      "yahoo": "BRITANNIA.NS",
+      "fyers": "NSE:BRITANNIA-EQ"
+    },
+    {
+      "symbol": "BSE",
+      "sector": "FIN SERVICE",
+      "yahoo": "BSE.NS",
+      "fyers": "NSE:BSE-EQ"
+    },
+    {
+      "symbol": "CAMS",
+      "sector": "FIN SERVICE",
+      "yahoo": "CAMS.NS",
+      "fyers": "NSE:CAMS-EQ"
+    },
+    {
+      "symbol": "CANBK",
+      "sector": "PSU BANK",
+      "yahoo": "CANBK.NS",
+      "fyers": "NSE:CANBK-EQ"
+    },
+    {
+      "symbol": "CDSL",
+      "sector": "FIN SERVICE",
+      "yahoo": "CDSL.NS",
+      "fyers": "NSE:CDSL-EQ"
+    },
+    {
+      "symbol": "CGPOWER",
+      "sector": "CAP GOODS",
+      "yahoo": "CGPOWER.NS",
+      "fyers": "NSE:CGPOWER-EQ"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "sector": "FIN SERVICE",
+      "yahoo": "CHOLAFIN.NS",
+      "fyers": "NSE:CHOLAFIN-EQ"
+    },
+    {
+      "symbol": "CIPLA",
+      "sector": "PHARMA",
+      "yahoo": "CIPLA.NS",
+      "fyers": "NSE:CIPLA-EQ"
+    },
+    {
+      "symbol": "COALINDIA",
+      "sector": "ENERGY",
+      "yahoo": "COALINDIA.NS",
+      "fyers": "NSE:COALINDIA-EQ"
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "sector": "OTHER",
+      "yahoo": "COCHINSHIP.NS",
+      "fyers": "NSE:COCHINSHIP-EQ"
+    },
+    {
+      "symbol": "COFORGE",
+      "sector": "IT",
+      "yahoo": "COFORGE.NS",
+      "fyers": "NSE:COFORGE-EQ"
+    },
+    {
+      "symbol": "COLPAL",
+      "sector": "FMCG",
+      "yahoo": "COLPAL.NS",
+      "fyers": "NSE:COLPAL-EQ"
+    },
+    {
+      "symbol": "CONCOR",
+      "sector": "LOGISTICS",
+      "yahoo": "CONCOR.NS",
+      "fyers": "NSE:CONCOR-EQ"
+    },
+    {
+      "symbol": "COROMANDEL",
+      "sector": "CHEMICALS",
+      "yahoo": "COROMANDEL.NS",
+      "fyers": "NSE:COROMANDEL-EQ"
+    },
+    {
+      "symbol": "CROMPTON",
+      "sector": "CONSUMER",
+      "yahoo": "CROMPTON.NS",
+      "fyers": "NSE:CROMPTON-EQ"
+    },
+    {
+      "symbol": "CUB",
+      "sector": "BANK",
+      "yahoo": "CUB.NS",
+      "fyers": "NSE:CUB-EQ"
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "sector": "CAP GOODS",
+      "yahoo": "CUMMINSIND.NS",
+      "fyers": "NSE:CUMMINSIND-EQ"
+    },
+    {
+      "symbol": "DABUR",
+      "sector": "FMCG",
+      "yahoo": "DABUR.NS",
+      "fyers": "NSE:DABUR-EQ"
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "sector": "DEFENCE",
+      "yahoo": "DATAPATTNS.NS",
+      "fyers": "NSE:DATAPATTNS-EQ"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "sector": "LOGISTICS",
+      "yahoo": "DELHIVERY.NS",
+      "fyers": "NSE:DELHIVERY-EQ"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "sector": "PHARMA",
+      "yahoo": "DIVISLAB.NS",
+      "fyers": "NSE:DIVISLAB-EQ"
+    },
+    {
+      "symbol": "DIXON",
+      "sector": "CONSUMER",
+      "yahoo": "DIXON.NS",
+      "fyers": "NSE:DIXON-EQ"
+    },
+    {
+      "symbol": "DLF",
+      "sector": "REALTY",
+      "yahoo": "DLF.NS",
+      "fyers": "NSE:DLF-EQ"
+    },
+    {
+      "symbol": "DMART",
+      "sector": "CONSUMER",
+      "yahoo": "DMART.NS",
+      "fyers": "NSE:DMART-EQ"
+    },
+    {
+      "symbol": "DRREDDY",
+      "sector": "PHARMA",
+      "yahoo": "DRREDDY.NS",
+      "fyers": "NSE:DRREDDY-EQ"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "sector": "AUTO",
+      "yahoo": "EICHERMOT.NS",
+      "fyers": "NSE:EICHERMOT-EQ"
+    },
+    {
+      "symbol": "ENRIN",
+      "sector": "ENERGY",
+      "yahoo": "ENRIN.NS",
+      "fyers": "NSE:ENRIN-EQ"
+    },
+    {
+      "symbol": "ETERNAL",
+      "sector": "NEW-AGE",
+      "yahoo": "ETERNAL.NS",
+      "fyers": "NSE:ETERNAL-EQ"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "sector": "BANK",
+      "yahoo": "FEDERALBNK.NS",
+      "fyers": "NSE:FEDERALBNK-EQ"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "sector": "AUTO",
+      "yahoo": "FORCEMOT.NS",
+      "fyers": "NSE:FORCEMOT-EQ"
+    },
+    {
+      "symbol": "FORTIS",
+      "sector": "PHARMA",
+      "yahoo": "FORTIS.NS",
+      "fyers": "NSE:FORTIS-EQ"
+    },
+    {
+      "symbol": "GAIL",
+      "sector": "ENERGY",
+      "yahoo": "GAIL.NS",
+      "fyers": "NSE:GAIL-EQ"
+    },
+    {
+      "symbol": "GLENMARK",
+      "sector": "PHARMA",
+      "yahoo": "GLENMARK.NS",
+      "fyers": "NSE:GLENMARK-EQ"
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "sector": "INFRA",
+      "yahoo": "GMRAIRPORT.NS",
+      "fyers": "NSE:GMRAIRPORT-EQ"
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "sector": "FMCG",
+      "yahoo": "GODFRYPHLP.NS",
+      "fyers": "NSE:GODFRYPHLP-EQ"
+    },
+    {
+      "symbol": "GODREJCP",
+      "sector": "FMCG",
+      "yahoo": "GODREJCP.NS",
+      "fyers": "NSE:GODREJCP-EQ"
+    },
+    {
+      "symbol": "GODREJPROP",
+      "sector": "REALTY",
+      "yahoo": "GODREJPROP.NS",
+      "fyers": "NSE:GODREJPROP-EQ"
+    },
+    {
+      "symbol": "GRASIM",
+      "sector": "CEMENT",
+      "yahoo": "GRASIM.NS",
+      "fyers": "NSE:GRASIM-EQ"
+    },
+    {
+      "symbol": "GVT&D",
+      "sector": "ENERGY",
+      "yahoo": "GVT&D.NS",
+      "fyers": "NSE:GVT&D-EQ"
+    },
+    {
+      "symbol": "HAL",
+      "sector": "DEFENCE",
+      "yahoo": "HAL.NS",
+      "fyers": "NSE:HAL-EQ"
+    },
+    {
+      "symbol": "HAVELLS",
+      "sector": "CONSUMER",
+      "yahoo": "HAVELLS.NS",
+      "fyers": "NSE:HAVELLS-EQ"
+    },
+    {
+      "symbol": "HCLTECH",
+      "sector": "IT",
+      "yahoo": "HCLTECH.NS",
+      "fyers": "NSE:HCLTECH-EQ"
+    },
+    {
+      "symbol": "HDFCAMC",
+      "sector": "FIN SERVICE",
+      "yahoo": "HDFCAMC.NS",
+      "fyers": "NSE:HDFCAMC-EQ"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sector": "BANK",
+      "yahoo": "HDFCBANK.NS",
+      "fyers": "NSE:HDFCBANK-EQ"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "sector": "FIN SERVICE",
+      "yahoo": "HDFCLIFE.NS",
+      "fyers": "NSE:HDFCLIFE-EQ"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "sector": "AUTO",
+      "yahoo": "HEROMOTOCO.NS",
+      "fyers": "NSE:HEROMOTOCO-EQ"
+    },
+    {
+      "symbol": "HINDALCO",
+      "sector": "METAL",
+      "yahoo": "HINDALCO.NS",
+      "fyers": "NSE:HINDALCO-EQ"
+    },
+    {
+      "symbol": "HINDPETRO",
+      "sector": "ENERGY",
+      "yahoo": "HINDPETRO.NS",
+      "fyers": "NSE:HINDPETRO-EQ"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "sector": "FMCG",
+      "yahoo": "HINDUNILVR.NS",
+      "fyers": "NSE:HINDUNILVR-EQ"
+    },
+    {
+      "symbol": "HINDZINC",
+      "sector": "METAL",
+      "yahoo": "HINDZINC.NS",
+      "fyers": "NSE:HINDZINC-EQ"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "sector": "AUTO",
+      "yahoo": "HYUNDAI.NS",
+      "fyers": "NSE:HYUNDAI-EQ"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "sector": "BANK",
+      "yahoo": "ICICIBANK.NS",
+      "fyers": "NSE:ICICIBANK-EQ"
+    },
+    {
+      "symbol": "ICICIGI",
+      "sector": "FIN SERVICE",
+      "yahoo": "ICICIGI.NS",
+      "fyers": "NSE:ICICIGI-EQ"
+    },
+    {
+      "symbol": "ICICILIFE",
+      "sector": "FIN SERVICE",
+      "yahoo": "ICICILIFE.NS",
+      "fyers": "NSE:ICICILIFE-EQ"
+    },
+    {
+      "symbol": "IDEA",
+      "sector": "TELECOM",
+      "yahoo": "IDEA.NS",
+      "fyers": "NSE:IDEA-EQ"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "sector": "BANK",
+      "yahoo": "IDFCFIRSTB.NS",
+      "fyers": "NSE:IDFCFIRSTB-EQ"
+    },
+    {
+      "symbol": "INDHOTEL",
+      "sector": "CONSUMER",
+      "yahoo": "INDHOTEL.NS",
+      "fyers": "NSE:INDHOTEL-EQ"
+    },
+    {
+      "symbol": "INDIANB",
+      "sector": "PSU BANK",
+      "yahoo": "INDIANB.NS",
+      "fyers": "NSE:INDIANB-EQ"
+    },
+    {
+      "symbol": "INDIGO",
+      "sector": "AVIATION",
+      "yahoo": "INDIGO.NS",
+      "fyers": "NSE:INDIGO-EQ"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "sector": "BANK",
+      "yahoo": "INDUSINDBK.NS",
+      "fyers": "NSE:INDUSINDBK-EQ"
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "sector": "TELECOM",
+      "yahoo": "INDUSTOWER.NS",
+      "fyers": "NSE:INDUSTOWER-EQ"
+    },
+    {
+      "symbol": "INFY",
+      "sector": "IT",
+      "yahoo": "INFY.NS",
+      "fyers": "NSE:INFY-EQ"
+    },
+    {
+      "symbol": "INOXWIND",
+      "sector": "ENERGY",
+      "yahoo": "INOXWIND.NS",
+      "fyers": "NSE:INOXWIND-EQ"
+    },
+    {
+      "symbol": "IOC",
+      "sector": "ENERGY",
+      "yahoo": "IOC.NS",
+      "fyers": "NSE:IOC-EQ"
+    },
+    {
+      "symbol": "IRFC",
+      "sector": "FIN SERVICE",
+      "yahoo": "IRFC.NS",
+      "fyers": "NSE:IRFC-EQ"
+    },
+    {
+      "symbol": "ITC",
+      "sector": "FMCG",
+      "yahoo": "ITC.NS",
+      "fyers": "NSE:ITC-EQ"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "sector": "METAL",
+      "yahoo": "JINDALSTEL.NS",
+      "fyers": "NSE:JINDALSTEL-EQ"
+    },
+    {
+      "symbol": "JIOFIN",
+      "sector": "FIN SERVICE",
+      "yahoo": "JIOFIN.NS",
+      "fyers": "NSE:JIOFIN-EQ"
+    },
+    {
+      "symbol": "JSWENERGY",
+      "sector": "ENERGY",
+      "yahoo": "JSWENERGY.NS",
+      "fyers": "NSE:JSWENERGY-EQ"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "sector": "METAL",
+      "yahoo": "JSWSTEEL.NS",
+      "fyers": "NSE:JSWSTEEL-EQ"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "sector": "CONSUMER",
+      "yahoo": "JUBLFOOD.NS",
+      "fyers": "NSE:JUBLFOOD-EQ"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "sector": "CONSUMER",
+      "yahoo": "KALYANKJIL.NS",
+      "fyers": "NSE:KALYANKJIL-EQ"
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "sector": "BANK",
+      "yahoo": "KARURVYSYA.NS",
+      "fyers": "NSE:KARURVYSYA-EQ"
+    },
+    {
+      "symbol": "KAYNES",
+      "sector": "CAP GOODS",
+      "yahoo": "KAYNES.NS",
+      "fyers": "NSE:KAYNES-EQ"
+    },
+    {
+      "symbol": "KEI",
+      "sector": "CAP GOODS",
+      "yahoo": "KEI.NS",
+      "fyers": "NSE:KEI-EQ"
+    },
+    {
+      "symbol": "KFINTECH",
+      "sector": "FIN SERVICE",
+      "yahoo": "KFINTECH.NS",
+      "fyers": "NSE:KFINTECH-EQ"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "sector": "BANK",
+      "yahoo": "KOTAKBANK.NS",
+      "fyers": "NSE:KOTAKBANK-EQ"
+    },
+    {
+      "symbol": "KPITTECH",
+      "sector": "IT",
+      "yahoo": "KPITTECH.NS",
+      "fyers": "NSE:KPITTECH-EQ"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "sector": "PHARMA",
+      "yahoo": "LAURUSLABS.NS",
+      "fyers": "NSE:LAURUSLABS-EQ"
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "sector": "FIN SERVICE",
+      "yahoo": "LICHSGFIN.NS",
+      "fyers": "NSE:LICHSGFIN-EQ"
+    },
+    {
+      "symbol": "LICI",
+      "sector": "OTHER",
+      "yahoo": "LICI.NS",
+      "fyers": "NSE:LICI-EQ"
+    },
+    {
+      "symbol": "LODHA",
+      "sector": "REALTY",
+      "yahoo": "LODHA.NS",
+      "fyers": "NSE:LODHA-EQ"
+    },
+    {
+      "symbol": "LT",
+      "sector": "INFRA",
+      "yahoo": "LT.NS",
+      "fyers": "NSE:LT-EQ"
+    },
+    {
+      "symbol": "LTF",
+      "sector": "FIN SERVICE",
+      "yahoo": "LTF.NS",
+      "fyers": "NSE:LTF-EQ"
+    },
+    {
+      "symbol": "LTM",
+      "sector": "IT",
+      "yahoo": "LTM.NS",
+      "fyers": "NSE:LTM-EQ"
+    },
+    {
+      "symbol": "LUPIN",
+      "sector": "PHARMA",
+      "yahoo": "LUPIN.NS",
+      "fyers": "NSE:LUPIN-EQ"
+    },
+    {
+      "symbol": "M&M",
+      "sector": "AUTO",
+      "yahoo": "M&M.NS",
+      "fyers": "NSE:M&M-EQ"
+    },
+    {
+      "symbol": "MAHABANK",
+      "sector": "PSU BANK",
+      "yahoo": "MAHABANK.NS",
+      "fyers": "NSE:MAHABANK-EQ"
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "sector": "FIN SERVICE",
+      "yahoo": "MANAPPURAM.NS",
+      "fyers": "NSE:MANAPPURAM-EQ"
+    },
+    {
+      "symbol": "MANKIND",
+      "sector": "PHARMA",
+      "yahoo": "MANKIND.NS",
+      "fyers": "NSE:MANKIND-EQ"
+    },
+    {
+      "symbol": "MARICO",
+      "sector": "FMCG",
+      "yahoo": "MARICO.NS",
+      "fyers": "NSE:MARICO-EQ"
+    },
+    {
+      "symbol": "MARUTI",
+      "sector": "AUTO",
+      "yahoo": "MARUTI.NS",
+      "fyers": "NSE:MARUTI-EQ"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "sector": "PHARMA",
+      "yahoo": "MAXHEALTH.NS",
+      "fyers": "NSE:MAXHEALTH-EQ"
+    },
+    {
+      "symbol": "MAZDOCK",
+      "sector": "DEFENCE",
+      "yahoo": "MAZDOCK.NS",
+      "fyers": "NSE:MAZDOCK-EQ"
+    },
+    {
+      "symbol": "MCX",
+      "sector": "FIN SERVICE",
+      "yahoo": "MCX.NS",
+      "fyers": "NSE:MCX-EQ"
+    },
+    {
+      "symbol": "MFSL",
+      "sector": "FIN SERVICE",
+      "yahoo": "MFSL.NS",
+      "fyers": "NSE:MFSL-EQ"
+    },
+    {
+      "symbol": "MOTHERSON",
+      "sector": "AUTO",
+      "yahoo": "MOTHERSON.NS",
+      "fyers": "NSE:MOTHERSON-EQ"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "sector": "OTHER",
+      "yahoo": "MOTILALOFS.NS",
+      "fyers": "NSE:MOTILALOFS-EQ"
+    },
+    {
+      "symbol": "MPHASIS",
+      "sector": "IT",
+      "yahoo": "MPHASIS.NS",
+      "fyers": "NSE:MPHASIS-EQ"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "sector": "FIN SERVICE",
+      "yahoo": "MUTHOOTFIN.NS",
+      "fyers": "NSE:MUTHOOTFIN-EQ"
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "sector": "FIN SERVICE",
+      "yahoo": "NAM-INDIA.NS",
+      "fyers": "NSE:NAM-INDIA-EQ"
+    },
+    {
+      "symbol": "NATIONALUM",
+      "sector": "METAL",
+      "yahoo": "NATIONALUM.NS",
+      "fyers": "NSE:NATIONALUM-EQ"
+    },
+    {
+      "symbol": "NAUKRI",
+      "sector": "NEW-AGE",
+      "yahoo": "NAUKRI.NS",
+      "fyers": "NSE:NAUKRI-EQ"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "sector": "CHEMICALS",
+      "yahoo": "NAVINFLUOR.NS",
+      "fyers": "NSE:NAVINFLUOR-EQ"
+    },
+    {
+      "symbol": "NBCC",
+      "sector": "INFRA",
+      "yahoo": "NBCC.NS",
+      "fyers": "NSE:NBCC-EQ"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "sector": "FMCG",
+      "yahoo": "NESTLEIND.NS",
+      "fyers": "NSE:NESTLEIND-EQ"
+    },
+    {
+      "symbol": "NHPC",
+      "sector": "ENERGY",
+      "yahoo": "NHPC.NS",
+      "fyers": "NSE:NHPC-EQ"
+    },
+    {
+      "symbol": "NMDC",
+      "sector": "METAL",
+      "yahoo": "NMDC.NS",
+      "fyers": "NSE:NMDC-EQ"
+    },
+    {
+      "symbol": "NTPC",
+      "sector": "ENERGY",
+      "yahoo": "NTPC.NS",
+      "fyers": "NSE:NTPC-EQ"
+    },
+    {
+      "symbol": "NYKAA",
+      "sector": "CONSUMER",
+      "yahoo": "NYKAA.NS",
+      "fyers": "NSE:NYKAA-EQ"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "sector": "REALTY",
+      "yahoo": "OBEROIRLTY.NS",
+      "fyers": "NSE:OBEROIRLTY-EQ"
+    },
+    {
+      "symbol": "OFSS",
+      "sector": "IT",
+      "yahoo": "OFSS.NS",
+      "fyers": "NSE:OFSS-EQ"
+    },
+    {
+      "symbol": "OIL",
+      "sector": "ENERGY",
+      "yahoo": "OIL.NS",
+      "fyers": "NSE:OIL-EQ"
+    },
+    {
+      "symbol": "ONGC",
+      "sector": "ENERGY",
+      "yahoo": "ONGC.NS",
+      "fyers": "NSE:ONGC-EQ"
+    },
+    {
+      "symbol": "PAGEIND",
+      "sector": "OTHER",
+      "yahoo": "PAGEIND.NS",
+      "fyers": "NSE:PAGEIND-EQ"
+    },
+    {
+      "symbol": "PATANJALI",
+      "sector": "FMCG",
+      "yahoo": "PATANJALI.NS",
+      "fyers": "NSE:PATANJALI-EQ"
+    },
+    {
+      "symbol": "PAYTM",
+      "sector": "NEW-AGE",
+      "yahoo": "PAYTM.NS",
+      "fyers": "NSE:PAYTM-EQ"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "sector": "IT",
+      "yahoo": "PERSISTENT.NS",
+      "fyers": "NSE:PERSISTENT-EQ"
+    },
+    {
+      "symbol": "PETRONET",
+      "sector": "ENERGY",
+      "yahoo": "PETRONET.NS",
+      "fyers": "NSE:PETRONET-EQ"
+    },
+    {
+      "symbol": "PFC",
+      "sector": "FIN SERVICE",
+      "yahoo": "PFC.NS",
+      "fyers": "NSE:PFC-EQ"
+    },
+    {
+      "symbol": "PGEL",
+      "sector": "CONSUMER",
+      "yahoo": "PGEL.NS",
+      "fyers": "NSE:PGEL-EQ"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "sector": "REALTY",
+      "yahoo": "PHOENIXLTD.NS",
+      "fyers": "NSE:PHOENIXLTD-EQ"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "sector": "CHEMICALS",
+      "yahoo": "PIDILITIND.NS",
+      "fyers": "NSE:PIDILITIND-EQ"
+    },
+    {
+      "symbol": "PIIND",
+      "sector": "CHEMICALS",
+      "yahoo": "PIIND.NS",
+      "fyers": "NSE:PIIND-EQ"
+    },
+    {
+      "symbol": "PNB",
+      "sector": "PSU BANK",
+      "yahoo": "PNB.NS",
+      "fyers": "NSE:PNB-EQ"
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "sector": "FIN SERVICE",
+      "yahoo": "PNBHOUSING.NS",
+      "fyers": "NSE:PNBHOUSING-EQ"
+    },
+    {
+      "symbol": "POLICYBZR",
+      "sector": "NEW-AGE",
+      "yahoo": "POLICYBZR.NS",
+      "fyers": "NSE:POLICYBZR-EQ"
+    },
+    {
+      "symbol": "POLYCAB",
+      "sector": "CAP GOODS",
+      "yahoo": "POLYCAB.NS",
+      "fyers": "NSE:POLYCAB-EQ"
+    },
+    {
+      "symbol": "POWERGRID",
+      "sector": "ENERGY",
+      "yahoo": "POWERGRID.NS",
+      "fyers": "NSE:POWERGRID-EQ"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "sector": "ENERGY",
+      "yahoo": "POWERINDIA.NS",
+      "fyers": "NSE:POWERINDIA-EQ"
+    },
+    {
+      "symbol": "PREMIERENE",
+      "sector": "ENERGY",
+      "yahoo": "PREMIERENE.NS",
+      "fyers": "NSE:PREMIERENE-EQ"
+    },
+    {
+      "symbol": "PRESTIGE",
+      "sector": "REALTY",
+      "yahoo": "PRESTIGE.NS",
+      "fyers": "NSE:PRESTIGE-EQ"
+    },
+    {
+      "symbol": "RADICO",
+      "sector": "FMCG",
+      "yahoo": "RADICO.NS",
+      "fyers": "NSE:RADICO-EQ"
+    },
+    {
+      "symbol": "RBLBANK",
+      "sector": "BANK",
+      "yahoo": "RBLBANK.NS",
+      "fyers": "NSE:RBLBANK-EQ"
+    },
+    {
+      "symbol": "RECLTD",
+      "sector": "FIN SERVICE",
+      "yahoo": "RECLTD.NS",
+      "fyers": "NSE:RECLTD-EQ"
+    },
+    {
+      "symbol": "RELIANCE",
+      "sector": "ENERGY",
+      "yahoo": "RELIANCE.NS",
+      "fyers": "NSE:RELIANCE-EQ"
+    },
+    {
+      "symbol": "RVNL",
+      "sector": "OTHER",
+      "yahoo": "RVNL.NS",
+      "fyers": "NSE:RVNL-EQ"
+    },
+    {
+      "symbol": "SAGILITY",
+      "sector": "IT",
+      "yahoo": "SAGILITY.NS",
+      "fyers": "NSE:SAGILITY-EQ"
+    },
+    {
+      "symbol": "SAIL",
+      "sector": "METAL",
+      "yahoo": "SAIL.NS",
+      "fyers": "NSE:SAIL-EQ"
+    },
+    {
+      "symbol": "SBICARD",
+      "sector": "FIN SERVICE",
+      "yahoo": "SBICARD.NS",
+      "fyers": "NSE:SBICARD-EQ"
+    },
+    {
+      "symbol": "SBILIFE",
+      "sector": "FIN SERVICE",
+      "yahoo": "SBILIFE.NS",
+      "fyers": "NSE:SBILIFE-EQ"
+    },
+    {
+      "symbol": "SBIN",
+      "sector": "PSU BANK",
+      "yahoo": "SBIN.NS",
+      "fyers": "NSE:SBIN-EQ"
+    },
+    {
+      "symbol": "SHREECEM",
+      "sector": "CEMENT",
+      "yahoo": "SHREECEM.NS",
+      "fyers": "NSE:SHREECEM-EQ"
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sector": "FIN SERVICE",
+      "yahoo": "SHRIRAMFIN.NS",
+      "fyers": "NSE:SHRIRAMFIN-EQ"
+    },
+    {
+      "symbol": "SIEMENS",
+      "sector": "CAP GOODS",
+      "yahoo": "SIEMENS.NS",
+      "fyers": "NSE:SIEMENS-EQ"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "sector": "CHEMICALS",
+      "yahoo": "SOLARINDS.NS",
+      "fyers": "NSE:SOLARINDS-EQ"
+    },
+    {
+      "symbol": "SONACOMS",
+      "sector": "AUTO",
+      "yahoo": "SONACOMS.NS",
+      "fyers": "NSE:SONACOMS-EQ"
+    },
+    {
+      "symbol": "SRF",
+      "sector": "CHEMICALS",
+      "yahoo": "SRF.NS",
+      "fyers": "NSE:SRF-EQ"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sector": "PHARMA",
+      "yahoo": "SUNPHARMA.NS",
+      "fyers": "NSE:SUNPHARMA-EQ"
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "sector": "CAP GOODS",
+      "yahoo": "SUPREMEIND.NS",
+      "fyers": "NSE:SUPREMEIND-EQ"
+    },
+    {
+      "symbol": "SUZLON",
+      "sector": "ENERGY",
+      "yahoo": "SUZLON.NS",
+      "fyers": "NSE:SUZLON-EQ"
+    },
+    {
+      "symbol": "SWIGGY",
+      "sector": "NEW-AGE",
+      "yahoo": "SWIGGY.NS",
+      "fyers": "NSE:SWIGGY-EQ"
+    },
+    {
+      "symbol": "SYRMA",
+      "sector": "CAP GOODS",
+      "yahoo": "SYRMA.NS",
+      "fyers": "NSE:SYRMA-EQ"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "sector": "FMCG",
+      "yahoo": "TATACONSUM.NS",
+      "fyers": "NSE:TATACONSUM-EQ"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "sector": "IT",
+      "yahoo": "TATAELXSI.NS",
+      "fyers": "NSE:TATAELXSI-EQ"
+    },
+    {
+      "symbol": "TATAPOWER",
+      "sector": "ENERGY",
+      "yahoo": "TATAPOWER.NS",
+      "fyers": "NSE:TATAPOWER-EQ"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "sector": "METAL",
+      "yahoo": "TATASTEEL.NS",
+      "fyers": "NSE:TATASTEEL-EQ"
+    },
+    {
+      "symbol": "TCS",
+      "sector": "IT",
+      "yahoo": "TCS.NS",
+      "fyers": "NSE:TCS-EQ"
+    },
+    {
+      "symbol": "TECHM",
+      "sector": "IT",
+      "yahoo": "TECHM.NS",
+      "fyers": "NSE:TECHM-EQ"
+    },
+    {
+      "symbol": "TIINDIA",
+      "sector": "AUTO",
+      "yahoo": "TIINDIA.NS",
+      "fyers": "NSE:TIINDIA-EQ"
+    },
+    {
+      "symbol": "TITAN",
+      "sector": "CONSUMER",
+      "yahoo": "TITAN.NS",
+      "fyers": "NSE:TITAN-EQ"
+    },
+    {
+      "symbol": "TMPV",
+      "sector": "AUTO",
+      "yahoo": "TMPV.NS",
+      "fyers": "NSE:TMPV-EQ"
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "sector": "PHARMA",
+      "yahoo": "TORNTPHARM.NS",
+      "fyers": "NSE:TORNTPHARM-EQ"
+    },
+    {
+      "symbol": "TRENT",
+      "sector": "CONSUMER",
+      "yahoo": "TRENT.NS",
+      "fyers": "NSE:TRENT-EQ"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "sector": "AUTO",
+      "yahoo": "TVSMOTOR.NS",
+      "fyers": "NSE:TVSMOTOR-EQ"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "sector": "BANK",
+      "yahoo": "UJJIVANSFB.NS",
+      "fyers": "NSE:UJJIVANSFB-EQ"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "sector": "CEMENT",
+      "yahoo": "ULTRACEMCO.NS",
+      "fyers": "NSE:ULTRACEMCO-EQ"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "sector": "PSU BANK",
+      "yahoo": "UNIONBANK.NS",
+      "fyers": "NSE:UNIONBANK-EQ"
+    },
+    {
+      "symbol": "UNITDSPR",
+      "sector": "FMCG",
+      "yahoo": "UNITDSPR.NS",
+      "fyers": "NSE:UNITDSPR-EQ"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "sector": "AUTO",
+      "yahoo": "UNOMINDA.NS",
+      "fyers": "NSE:UNOMINDA-EQ"
+    },
+    {
+      "symbol": "UPL",
+      "sector": "CHEMICALS",
+      "yahoo": "UPL.NS",
+      "fyers": "NSE:UPL-EQ"
+    },
+    {
+      "symbol": "VBL",
+      "sector": "FMCG",
+      "yahoo": "VBL.NS",
+      "fyers": "NSE:VBL-EQ"
+    },
+    {
+      "symbol": "VEDL",
+      "sector": "METAL",
+      "yahoo": "VEDL.NS",
+      "fyers": "NSE:VEDL-EQ"
+    },
+    {
+      "symbol": "VMM",
+      "sector": "CONSUMER",
+      "yahoo": "VMM.NS",
+      "fyers": "NSE:VMM-EQ"
+    },
+    {
+      "symbol": "VOLTAS",
+      "sector": "CONSUMER",
+      "yahoo": "VOLTAS.NS",
+      "fyers": "NSE:VOLTAS-EQ"
+    },
+    {
+      "symbol": "WAAREEENER",
+      "sector": "ENERGY",
+      "yahoo": "WAAREEENER.NS",
+      "fyers": "NSE:WAAREEENER-EQ"
+    },
+    {
+      "symbol": "WIPRO",
+      "sector": "IT",
+      "yahoo": "WIPRO.NS",
+      "fyers": "NSE:WIPRO-EQ"
+    },
+    {
+      "symbol": "YESBANK",
+      "sector": "BANK",
+      "yahoo": "YESBANK.NS",
+      "fyers": "NSE:YESBANK-EQ"
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "sector": "PHARMA",
+      "yahoo": "ZYDUSLIFE.NS",
+      "fyers": "NSE:ZYDUSLIFE-EQ"
+    }
+  ]
+}
