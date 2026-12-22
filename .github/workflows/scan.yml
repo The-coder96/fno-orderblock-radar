@@ -1,4 +1,4 @@
-name: Live F&O OrderBlock Scan & Pages Deploy
+name: Live F&O OrderBlock Scan (Commit to Main for Cloudflare)
 
 on:
   workflow_dispatch:
@@ -9,21 +9,18 @@ on:
         default: "false"
   push:
     branches: [main]
+    paths-ignore:
+      - "orderblock_proto/dashboard/data/board.json"
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: "pages-scan"
+  group: "fno-ob-scan"
   cancel-in-progress: true
 
 jobs:
-  scan-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  scan:
     runs-on: ubuntu-latest
     steps:
       - name: Check NSE Market Hours (IST)
@@ -65,17 +62,15 @@ jobs:
         if: steps.mkt.outputs.run_scan == 'true'
         run: python orderblock_proto/scanner.py --once
 
-      - name: Setup GitHub Pages
+      - name: Commit updated board.json to main
         if: steps.mkt.outputs.run_scan == 'true'
-        uses: actions/configure-pages@v5
-
-      - name: Upload dashboard artifact
-        if: steps.mkt.outputs.run_scan == 'true'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "orderblock_proto/dashboard"
-
-      - name: Deploy to GitHub Pages
-        if: steps.mkt.outputs.run_scan == 'true'
-        id: deployment
-        uses: actions/deploy-pages@v4
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add orderblock_proto/dashboard/data/board.json
+          if git diff --cached --quiet; then
+            echo "No changes to board.json"
+          else
+            git commit -m "Update F&O OrderBlock board.json [skip ci]"
+            git push
+          fi
